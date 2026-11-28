@@ -1,0 +1,11 @@
+{
+    "masterVersionFile": "https://raw.githubusercontent.com/Chris3s/c-expanded-surveying/main/expanded_surveying.version",
+    "modName": "C-Expanded Surveying",
+    "modThreadId": 0,
+    "modVersion": {
+        "major": 0,
+        "minor": 1,
+        "patch": 0
+    },
+    "directDownloadURL": "https://github.com/Chris3s/c-expanded-surveying/releases/download/v0.1.0/C-Expanded-Surveying-0.1.0.zip"
+}
