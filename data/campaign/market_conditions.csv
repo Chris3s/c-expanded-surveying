@@ -1,0 +1,2 @@
+name,id,tags,planetary,decivRemove,script,desc,icon,order
+Irregular Climate,irregular_climate,,TRUE,,com.fs.starfarer.api.impl.campaign.econ.BaseHazardCondition,"This world's hazards do not present at constant intensity. Seasonal drift, irregular solar and atmospheric cycles, and intermittent geological activity combine to produce recurring windows of relative calm between periods of extremity.",graphics/icons/markets/irregular_climate.png,111

@@ -1,0 +1,16 @@
+{
+    "id": "expanded_surveying",
+    "name": "C-Expanded Surveying",
+    "version": "0.1.0",
+    "author": "Chrises",
+    "description": "Adjusts the survey cost to be more expensive mostly for hazardous planets, but introduces random events to increase resources or lower the hazard rating.",
+    "gameVersion": "0.98a",
+    "jars": ["jars/C-ExpandedSurveying.jar"],
+    "modPlugin": "data.plugins.ExpandedSurveyingModPlugin",
+    "dependencies": [
+        {
+            "id": "lw_lazylib",
+            "name": "LazyLib"
+        }
+    ]
+}
